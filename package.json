@@ -1,0 +1,16 @@
+{
+  "name": "101421575_comp3123_labtest1",
+  "version": "1.0.0",
+  "description": "COMP3123 Lab Test 1 solutions (ES6 & Node.js) for student 101421575.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "q1": "node Q1/lowerCaseWords.js",
+    "q2": "node Q2/callbacks.js",
+    "add-logs": "node Q3/add.js",
+    "remove-logs": "node Q3/remove.js",
+    "demo": "npm run q1 && npm run q2 && npm run add-logs && npm run remove-logs"
+  },
+  "author": "101421575",
+  "license": "UNLICENSED"
+}
